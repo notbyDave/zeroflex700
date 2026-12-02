@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/zeroflex-banner.png" alt="ZeroFlex — Full-Stack AI Engineer" width="100%" />
 
-  <h1>ZeroFlex</h1>
+  <h1>Odedeji Olawale David</h1>
   <p><strong>Full-Stack AI Engineer</strong> · AI Systems & Automation · Backend Engineering · Cybersecurity</p>
   <p><em>Nigeria</em></p>
 
@@ -16,7 +16,7 @@
 
 ## 👋 Professional Introduction
 
-I am **ZeroFlex** (GitHub: [zeroflex700](https://github.com/zeroflex700)), a **Full-Stack AI Engineer** focused on building practical full-stack products, AI-assisted workflows, backend services, and security-conscious development practices. My work emphasizes clear system boundaries, maintainable implementation, and automation that supports real engineering outcomes.
+I am **Odedeji Olawale David** (GitHub: [zeroflex700](https://github.com/zeroflex700)), a **Full-Stack AI Engineer** focused on building practical full-stack products, AI-assisted workflows, backend services, and security-conscious development practices. My work emphasizes clear system boundaries, maintainable implementation, and automation that supports real engineering outcomes.
 
 > **Contact:** *Awaiting information (email / LinkedIn not yet provided).*
 
